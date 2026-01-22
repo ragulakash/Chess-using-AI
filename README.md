@@ -2,9 +2,6 @@
 
 A simple, modern, and beautiful Chess application built with React, letting you play against a powerful AI.
 
-![Chess AI Screenshot](https://raw.githubusercontent.com/wiki/ragulakash/Chess/chess-shot.png) 
-*(Note: Replace with actual screenshot path if hosted)*
-
 ## 🚀 Features
 
 - **Play vs AI**: Challenge a computer opponent powered by [chess-api.com](https://chess-api.com/).
